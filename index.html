@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>الأستاذ خالد رزقي | دروس الدعم والتقوية - الرياضيات والفيزياء</title>
+	<link rel="stylesheet" href="style.css">
+	<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+	<header>
+		<nav class="navbar">
+			<div class="logo">Prof. Khalid <span>Rezqi</span></div>
+			<ul class="nav-links">
+				<li><a href="#home">الرئيسية</a></li>
+				<li><a href="#about">من أنا</a></li>
+				<li><a href="#courses">المستويات والمواد</a></li>
+				<li><a href="#program">البرنامج الأسبوعي</a></li>
+				<li><a href="#contact">التسجيل والتواصل</a></li>
+			</ul>
+			<div class="menu-toggle" id="mobile-menu">☰</div>
+		</nav>
+	</header>
+
+	<section id="home" class="hero">
+		<div class="hero-content">
+			<h1>تفوقك في <span>الرياضيات والفيزياء</span> يبدأ من هنا</h1>
+			<p>دروس الدعم والتقوية لجميع المستويات (الابتدائي، الإعدادي، والثانوي التأهيلي) بمدينة مكناس، بأسلوب مبسط، ملخصات مركزة، وسلاسل تمارين متدرجة.</p>
+			<div class="hero-buttons">
+				<a href="#contact" class="btn primary-btn">سجّل الآن</a>
+				<a href="#courses" class="btn secondary-btn">تصفح المستويات</a>
+			</div>
+		</div>
+	</section>
+
+	<section id="about" class="about section">
+		<h2 class="section-title">من أنا؟</h2>
+		<div class="about-container">
+			<div class="about-card">
+				<h3>الأستاذ خالد رزقي</h3>
+				<p>حاصل على الإجازة المهنية في الفيزياء، ومؤطر متخصص في تقديم دروس الدعم والتقوية في مادتي الرياضيات والفيزياء بمكناس. أعتمد منهجية عملية تقوم على فهم القواعد الأساسية، التبسيط خطوة بخطوة، والتحضير المكثف للفروض والامتحانات الإشهادية عبر ملخصات وسلاسل تمارين مصححة.</p>
+			</div>
+		</div>
+	</section>
+
+	<section id="courses" class="courses section bg-light">
+		<h2 class="section-title">المستويات والمواد</h2>
+		<div class="cards-grid">
+			<div class="card">
+				<div class="card-icon">📚</div>
+				<h3>التعليم الابتدائي</h3>
+				<p>تأسيس قوي في الرياضيات، الحساب الذهني، وحل المسائل لتجهيز التلاميذ للمرحلة الإعدادية بثقة.</p>
+			</div>
+			<div class="card">
+				<div class="card-icon">📐</div>
+				<h3>التعليم الثانوي الإعدادي</h3>
+				<p>دروس شاملة في الرياضيات والفيزياء لجميع مستويات الإعدادي، مع تحضير خاص للامتحان الجهوي (الثالثة إعدادي).</p>
+			</div>
+			<div class="card">
+				<div class="card-icon">⚛️</div>
+				<h3>التعليم الثانوي التأهيلي</h3>
+				<p>مرافقة دقيقة في الرياضيات والفيزياء (الجذع المشترك، الأولى والثانية باكالوريا) مع سلاسل تمارين وتصحيح امتحانات وطنية.</p>
+			</div>
+		</div>
+	</section>
+
+	<section id="program" class="program section">
+		<h2 class="section-title">العرض الأسبوعي المميز</h2>
+		<div class="pricing-card">
+			<h3>البرنامج المتكامل (رياضيات + فيزياء)</h3>
+			<div class="price">1600 <span>درهم</span></div>
+			<ul class="features">
+				<li>✔ 4 ساعات أسبوعياً في مادة الرياضيات</li>
+				<li>✔ 4 ساعات أسبوعياً في مادة الفيزياء</li>
+				<li>✔ ملخصات دروس احترافية (PDF)</li>
+				<li>✔ سلاسل تمارين متدرجة مع التصحيح المفصل</li>
+				<li>✔ تتبع مستمر وتحضير للفروض</li>
+			</ul>
+			<a href="#contact" class="btn primary-btn">احجز مقعدك</a>
+		</div>
+	</section>
+
+	<section id="contact" class="contact section bg-light">
+		<h2 class="section-title">التسجيل والتواصل</h2>
+		<div class="contact-container">
+			<form id="registerForm" class="contact-form">
+				<div class="form-group">
+					<label for="name">الاسم الكامل للتلميذ(ة):</label>
+					<input type="text" id="name" placeholder="أدخل الاسم الكامل" required>
+				</div>
+				<div class="form-group">
+					<label for="level">المستوى الدراسي:</label>
+					<select id="level" required>
+						<option value="">-- اختر المستوى --</option>
+						<option value="ابتدائي">التعليم الابتدائي</option>
+						<option value="إعدادي">التعليم الثانوي الإعدادي</option>
+						<option value="تأهيلي">التعليم الثانوي التأهيلي</option>
+					</select>
+				</div>
+				<div class="form-group">
+					<label for="phone">رقم الهاتف:</label>
+					<input type="tel" id="phone" placeholder="06XXXXXXXX" required>
+				</div>
+				<button type="submit" class="btn primary-btn full-width">إرسال طلب التسجيل</button>
+				<p id="formMessage" class="form-message"></p>
+			</form>
+		</div>
+	</section>
+
+	<!-- زر واتساب عائم (بدّل 212625808110
+      برقمك الدولي) -->
+	<a href="https://wa.me/212625808110" target="_blank" rel="noopener noreferrer" class="whatsapp-float">
+		واتساب
+	</a>
+
+	<footer>
+		<p>© 2026 Prof. Khalid Rezqi - مكناس. جميع الحقوق محفوظة.</p>
+	</footer>
+
+	<script src="script.js"></script>
+</body>
+</html>

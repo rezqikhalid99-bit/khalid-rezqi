@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ar" dir="rtl" translate="no">
+<head>
+  <meta charset="utf-8">
+  <meta name="google" content="notranslate">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#101d3c">
+  <title>لوحة الإدارة · PRF_KHALID_REZQI</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23101d3c'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='26' fill='%23e7b95e'%3EKR%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css?v=20261229b">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js?v=20261229b"></script>
+</head>
+<body class="admin-body">
+  <section class="auth-screen" id="auth-screen">
+    <div class="auth-aside">
+      <a class="admin-brand" href="index.html"><span class="admin-brand-mark">KR</span><span>PRF_KHALID_REZQI<small data-i18n="aside_sub">لوحة الإدارة</small></span></a>
+      <div class="auth-message">
+        <span class="auth-kicker" data-i18n="aside_kicker">مساحة التسيير الخاصة بك</span>
+        <h1 data-i18n-html="aside_title">تدريس منظّم.<br><em>تلاميذ يتفوقون.</em></h1>
+        <p data-i18n="aside_desc">تحكّم في كل قسم من أقسام الموقع وطلبات التسجيل من مكان واحد.</p>
+        <div class="auth-aside-foot" data-i18n-html="aside_foot">الرياضيات <i>✳</i> الفيزياء <i>✳</i> مكناس</div>
+      </div>
+    </div>
+    <div class="auth-panel">
+      <div class="auth-panel-top">
+        <button type="button" class="lang-pill" id="auth-lang-toggle" aria-label="تغيير اللغة">FR</button>
+        <a class="back-site" href="index.html"><span data-i18n="back_site">العودة إلى الموقع</span> ←</a>
+      </div>
+      <form id="login-form" class="auth-card">
+        <span class="auth-kicker" data-i18n="auth_kicker">دخول آمن</span>
+        <h2 data-i18n="auth_heading">مرحباً بعودتك.</h2>
+        <p data-i18n="auth_sub">سجّل الدخول للوصول إلى لوحة التحكم.</p>
+        <label for="admin-email" data-i18n="email_label">البريد الإلكتروني</label>
+        <input id="admin-email" type="email" autocomplete="username" required placeholder="name@example.com" dir="ltr">
+        <label for="admin-password" data-i18n="password_label">كلمة المرور</label>
+        <input id="admin-password" type="password" autocomplete="current-password" required placeholder="••••••••" dir="ltr">
+        <button class="admin-button primary-button" type="submit" id="login-button"><span data-i18n="login_btn">تسجيل الدخول</span> <span>↗</span></button>
+        <div class="auth-error" id="auth-error" role="alert"></div>
+        <small class="auth-footnote" data-i18n="auth_foot">المصادقة محمية بواسطة Supabase.</small>
+      </form>
+      <div class="auth-config-warning" id="config-warning" hidden data-i18n-html="config_warning">إعدادات Supabase غير مكتملة. أكمل <code>supabase-config.js</code> واتبع دليل النشر.</div>
+    </div>
+  </section>
+
+  <div class="dashboard" id="dashboard" hidden>
+    <aside class="sidebar" id="sidebar">
+      <a class="admin-brand sidebar-brand" href="index.html"><span class="admin-brand-mark">KR</span><span>PRF_KHALID_REZQI<small data-i18n="sidebar_sub">إدارة الموقع والدروس</small></span></a>
+      <div class="sidebar-label" data-i18n="sec_workspace">مساحة العمل</div>
+      <nav class="side-nav" id="side-nav" aria-label="التنقل في لوحة الإدارة">
+        <button type="button" class="side-link active" data-view="overview"><span>▦</span><b data-i18n="nav_overview">نظرة عامة</b></button>
+        <div class="side-separator" data-i18n="sec_content">أقسام الموقع (حسب الترتيب)</div>
+        <button type="button" class="side-link" data-view="profile"><span>◉</span><b data-i18n="nav_profile">الأستاذ والملف الشخصي</b></button>
+        <button type="button" class="side-link" data-view="offerings"><span>▤</span><b data-i18n="nav_offerings">المستويات والعروض</b></button>
+        <button type="button" class="side-link" data-view="resources"><span>▧</span><b data-i18n="nav_resources">الموارد التعليمية</b></button>
+        <button type="button" class="side-link" data-view="schedules"><span>◷</span><b data-i18n="nav_schedules">جدول الحصص</b></button>
+        <button type="button" class="side-link" data-view="subjects"><span>∑</span><b data-i18n="nav_subjects">المواد والبرامج</b></button>
+        <button type="button" class="side-link" data-view="testimonials"><span>☆</span><b data-i18n="nav_testimonials">آراء التلاميذ</b></button>
+        <button type="button" class="side-link" data-view="faqs"><span>؟</span><b data-i18n="nav_faqs">الأسئلة المتكررة</b></button>
+        <div class="side-separator" data-i18n="sec_students">التسجيل والتواصل</div>
+        <button type="button" class="side-link" data-view="inquiries"><span>✉</span><b data-i18n="nav_inquiries">طلبات التسجيل</b> <i class="nav-count" id="new-inquiries-count">0</i></button>
+        <div class="side-separator" data-i18n="sec_config">الإعدادات العامة</div>
+        <button type="button" class="side-link" data-view="settings"><span>⚙</span><b data-i18n="nav_settings">الإعدادات وSEO</b></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <a href="index.html" target="_blank" rel="noopener noreferrer">↗ <span data-i18n="view_site_full">عرض الموقع العام</span></a>
+        <button type="button" id="logout-button">⇥ <span data-i18n="logout">تسجيل الخروج</span></button>
+      </div>
+      <div class="sidebar-user"><span class="user-avatar">KR</span><span><strong id="user-email">المسؤول</strong><small data-i18n="secure_access">وصول محمي</small></span><i class="user-online"></i></div>
+    </aside>
+    <div class="admin-main">
+      <header class="topbar">
+        <button type="button" class="mobile-sidebar-toggle" id="sidebar-toggle" aria-label="فتح القائمة">☰</button>
+        <div class="breadcrumb"><span data-i18n="crumb_admin">الإدارة</span><b>/</b><strong id="breadcrumb-current">نظرة عامة</strong></div>
+        <div class="topbar-right">
+          <span class="sync-state" id="sync-state"><i></i><span>جارٍ الاتصال…</span></span>
+          <button type="button" class="lang-pill" id="admin-lang-toggle" aria-label="تغيير اللغة">FR</button>
+          <a class="public-preview" href="index.html" target="_blank" rel="noopener noreferrer" data-i18n="view_site_short">عرض الموقع ↗</a>
+        </div>
+      </header>
+      <main class="content-area" id="content-area"></main>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-backdrop" hidden>
+    <section class="editor-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-head">
+        <div><span class="modal-kicker" data-i18n="modal_kicker">إدارة المحتوى</span><h2 id="modal-title">إضافة عنصر</h2></div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="إغلاق">×</button>
+      </div>
+      <form id="editor-form">
+        <div class="modal-fields" id="modal-fields"></div>
+        <div class="modal-actions">
+          <button type="button" class="admin-button quiet-button" id="modal-cancel" data-i18n="cancel">إلغاء</button>
+          <button type="submit" class="admin-button primary-button" id="save-button"><span data-i18n="save">حفظ</span> <span>↗</span></button>
+        </div>
+      </form>
+    </section>
+  </div>
+
+  <div class="modal-backdrop" id="confirm-backdrop" hidden>
+    <section class="editor-modal confirm-modal" role="alertdialog" aria-modal="true" aria-labelledby="confirm-title" aria-describedby="confirm-message">
+      <div class="modal-head">
+        <div><span class="modal-kicker" data-i18n="confirm_kicker">تأكيد العملية</span><h2 id="confirm-title">تأكيد الحذف</h2></div>
+        <button type="button" class="modal-close" id="confirm-close" aria-label="إغلاق">×</button>
+      </div>
+      <p class="confirm-message" id="confirm-message"></p>
+      <div class="modal-actions">
+        <button type="button" class="admin-button quiet-button" id="confirm-cancel" data-i18n="cancel">إلغاء</button>
+        <button type="button" class="admin-button danger-button" id="confirm-ok" data-i18n="delete_confirm">حذف</button>
+      </div>
+    </section>
+  </div>
+
+  <div class="toast-stack" id="toast-stack" aria-live="polite"></div>
+  <script src="curriculum-catalog.js?v=20261229b"></script>
+  <script src="admin.js?v=20261229b"></script>
+</body>
+</html>

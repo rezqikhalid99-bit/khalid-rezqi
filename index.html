@@ -1,123 +1,154 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>الأستاذ خالد رزقي | دروس الدعم والتقوية - الرياضيات والفيزياء</title>
-	<link rel="stylesheet" href="style.css">
-	<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101d3c">
+  <meta name="description" content="دروس الدعم والتقوية في الرياضيات والفيزياء بمكناس لجميع المستويات.">
+  <title>الأستاذ خالد رزقي | دروس الدعم بمكناس</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23101d3c'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='26' fill='%23e7b95e'%3EKR%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20261229b">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js?v=20261229b"></script>
 </head>
 <body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="التنقل الرئيسي">
+      <a class="brand" href="#home" aria-label="الرئيسية">
+        <span class="brand-mark">K<span>R</span></span>
+        <span class="brand-copy"><strong>PRF_KHALID_REZQI</strong><small data-ar="أستاذ الرياضيات والفيزياء" data-fr="Professeur de maths & physique">أستاذ الرياضيات والفيزياء</small></span>
+      </a>
+      <button class="menu-toggle" id="mobile-menu" type="button" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+      <div class="nav-links" id="nav-links">
+        <a href="#home" data-ar="الرئيسية" data-fr="Accueil">الرئيسية</a>
+        <a href="#about" data-ar="الأستاذ" data-fr="Le professeur">الأستاذ</a>
+        <a href="#courses" data-ar="المستويات" data-fr="Niveaux">المستويات</a>
+        <a href="#resources" data-ar="الموارد" data-fr="Ressources">الموارد</a>
+        <a href="#contact" data-ar="التسجيل" data-fr="Inscription">التسجيل</a>
+      </div>
+      <div class="nav-actions">
+        <button class="lang-toggle" id="language-toggle" type="button" aria-label="Changer de langue">FR</button>
+        <a class="nav-cta" href="#contact" data-ar="احجز مقعدك ↗" data-fr="Réserver ↗">احجز مقعدك ↗</a>
+      </div>
+    </nav>
+  </header>
 
-	<header>
-		<nav class="navbar">
-			<div class="logo">Prof. Khalid <span>Rezqi</span></div>
-			<ul class="nav-links">
-				<li><a href="#home">الرئيسية</a></li>
-				<li><a href="#about">من أنا</a></li>
-				<li><a href="#courses">المستويات والمواد</a></li>
-				<li><a href="#program">البرنامج الأسبوعي</a></li>
-				<li><a href="#contact">التسجيل والتواصل</a></li>
-			</ul>
-			<div class="menu-toggle" id="mobile-menu">☰</div>
-		</nav>
-	</header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-glow hero-glow-one"></div><div class="hero-glow hero-glow-two"></div>
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="status-dot"></span><span data-ar="دروس حضورية وعن بُعد • مكناس" data-fr="Cours en présentiel et en ligne • Meknès">دروس حضورية وعن بُعد • مكناس</span></div>
+          <h1 data-ar="افهم الفكرة،<br>واصنع <em>تفوقك.</em>" data-fr="Comprenez mieux.<br>Visez <em>l’excellence.</em>">افهم الفكرة،<br>واصنع <em>تفوقك.</em></h1>
+          <p data-ar="مواكبة متميزة في الرياضيات والفيزياء، من بناء الأساسيات إلى الاستعداد للامتحانات بثقة." data-fr="Un accompagnement exigeant en mathématiques et physique, des fondamentaux à la préparation des examens.">مواكبة متميزة في الرياضيات والفيزياء، من بناء الأساسيات إلى الاستعداد للامتحانات بثقة.</p>
+          <div class="hero-actions">
+            <a class="button button-gold" href="#contact"><span data-ar="ابدأ رحلتك الدراسية" data-fr="Commencer mon parcours">ابدأ رحلتك الدراسية</span><span>↗</span></a>
+            <a class="text-link" href="#courses"><span data-ar="اكتشف البرامج" data-fr="Découvrir les programmes">اكتشف البرامج</span><span class="dir-arrow">←</span></a>
+          </div>
+          <div class="hero-proof"><div class="avatar-stack"><span>KR</span><span>م</span><span>✓</span></div><span data-ar="تعلم منظّم، نتائج ملموسة" data-fr="Un apprentissage structuré, des résultats concrets">تعلم منظّم، نتائج ملموسة</span><span class="proof-stars">★★★★★</span></div>
+        </div>
+        <div class="hero-visual" aria-label="لوحة تعليمية للرياضيات والفيزياء">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="visual-card main-visual-card">
+            <div class="visual-top"><span class="visual-label"><i></i><span data-ar="حصتك القادمة تبدأ الآن" data-fr="Votre prochain cours commence">حصتك القادمة تبدأ الآن</span></span><span class="visual-dots">•••</span></div>
+            <div class="formula">f(x) = ax<sup>2</sup> + bx + c</div>
+            <div class="chart-area"><span class="chart-grid"></span><svg viewBox="0 0 360 150" role="img" aria-label="منحنى دالة رياضية"><path class="chart-axis" d="M20 130H345M180 10V140"/><path class="chart-curve" d="M24 24 C95 120 130 136 180 136 C230 136 266 120 336 24"/></svg><span class="chart-point">x₀</span></div>
+            <div class="visual-bottom"><span>Δ = b² − 4ac</span><span class="solved-badge">✓ <span data-ar="تم الفهم" data-fr="Compris">تم الفهم</span></span></div>
+          </div>
+          <div class="floating-note note-top"><span class="note-icon">∑</span><span><strong>Mathématiques</strong><small data-ar="خطوة بخطوة" data-fr="Pas à pas">خطوة بخطوة</small></span></div>
+          <div class="floating-note note-bottom"><span class="note-icon gold-icon">⚛</span><span><strong>Physique</strong><small data-ar="تدريب تطبيقي" data-fr="Pratique guidée">تدريب تطبيقي</small></span><span class="note-check">✓</span></div>
+          <div class="visual-caption"><span class="caption-line"></span><span data-ar="الفهم هو أول طريق النجاح" data-fr="La compréhension, premier pas vers la réussite">الفهم هو أول طريق النجاح</span></div>
+        </div>
+      </div>
+      <div class="hero-bottom container"><span data-ar="الرياضيات" data-fr="Mathématiques">الرياضيات</span><b>✳</b><span data-ar="الفيزياء" data-fr="Physique">الفيزياء</span><b>✳</b><span data-ar="الكيمياء" data-fr="Chimie">الكيمياء</span><b>✳</b><span data-ar="مكناس، المغرب" data-fr="Meknès, Maroc">مكناس، المغرب</span></div>
+    </section>
 
-	<section id="home" class="hero">
-		<div class="hero-content">
-			<h1>تفوقك في <span>الرياضيات والفيزياء</span> يبدأ من هنا</h1>
-			<p>دروس الدعم والتقوية لجميع المستويات (الابتدائي، الإعدادي، والثانوي التأهيلي) بمدينة مكناس، بأسلوب مبسط، ملخصات مركزة، وسلاسل تمارين متدرجة.</p>
-			<div class="hero-buttons">
-				<a href="#contact" class="btn primary-btn">سجّل الآن</a>
-				<a href="#courses" class="btn secondary-btn">تصفح المستويات</a>
-			</div>
-		</div>
-	</section>
+    <section class="intro-section section" id="about">
+      <div class="container intro-grid">
+        <div class="section-kicker"><span class="kicker-number">01</span><span data-ar="منهجية تصنع الفرق" data-fr="Une méthode qui fait la différence">منهجية تصنع الفرق</span></div>
+        <div><h2 class="section-heading" data-ar="ليس حفظاً للقواعد.<br><em>بل فهماً يبقى.</em>" data-fr="Plus que des formules.<br><em>Une compréhension durable.</em>">ليس حفظاً للقواعد.<br><em>بل فهماً يبقى.</em></h2></div>
+        <div class="intro-text"><div class="teacher-chip"><img id="teacher-photo" alt="" hidden><span class="teacher-initials" id="teacher-initials">KR</span><span><strong id="teacher-name">الأستاذ خالد رزقي</strong><small id="teacher-title">أستاذ الرياضيات والفيزياء</small></span></div><p id="teacher-bio" data-ar="أنا الأستاذ خالد رزقي، أرافق التلاميذ في مكناس لبناء فهم متين للرياضيات والفيزياء. نشرح ببساطة، نتدرب بذكاء، ونتقدم معاً." data-fr="Je suis Khalid Rezqi. J’accompagne les élèves à Meknès pour construire des bases solides en maths et en physique. Des explications claires, des exercices ciblés et une progression suivie.">أنا الأستاذ خالد رزقي، أرافق التلاميذ في مكناس لبناء فهم متين للرياضيات والفيزياء. نشرح ببساطة، نتدرب بذكاء، ونتقدم معاً.</p><a class="underlined-link" href="#contact"><span data-ar="تعرّف على طريقة العمل" data-fr="Parlons de vos objectifs">تعرّف على طريقة العمل</span><span>↗</span></a></div>
+      </div>
+      <div class="container stats-row"><div class="stat"><strong>3<span>+</span></strong><span data-ar="مستويات دراسية" data-fr="niveaux scolaires">مستويات دراسية</span></div><div class="stat"><strong>2</strong><span data-ar="مواد أساسية" data-fr="matières principales">مواد أساسية</span></div><div class="stat"><strong>100<span>%</span></strong><span data-ar="مواكبة شخصية" data-fr="suivi personnalisé">مواكبة شخصية</span></div><div class="stat stat-note"><span class="stat-spark">✳</span><span data-ar="كل سؤال مهم.<br>وكل تقدم يستحق الاحتفاء." data-fr="Chaque question compte.<br>Chaque progrès mérite d’être célébré.">كل سؤال مهم.<br>وكل تقدم يستحق الاحتفاء.</span></div></div>
+    </section>
 
-	<section id="about" class="about section">
-		<h2 class="section-title">من أنا؟</h2>
-		<div class="about-container">
-			<div class="about-card">
-				<h3>الأستاذ خالد رزقي</h3>
-				<p>حاصل على الإجازة المهنية في الفيزياء، ومؤطر متخصص في تقديم دروس الدعم والتقوية في مادتي الرياضيات والفيزياء بمكناس. أعتمد منهجية عملية تقوم على فهم القواعد الأساسية، التبسيط خطوة بخطوة، والتحضير المكثف للفروض والامتحانات الإشهادية عبر ملخصات وسلاسل تمارين مصححة.</p>
-			</div>
-		</div>
-	</section>
+    <section class="levels-section section" id="courses">
+      <div class="container">
+        <div class="section-head"><div><div class="section-kicker"><span class="kicker-number">02</span><span data-ar="برامج حسب مستواك" data-fr="Des cours à votre niveau">برامج حسب مستواك</span></div><h2 class="section-heading" data-ar="طريق واضح نحو <em>التقدم.</em>" data-fr="Un parcours clair vers <em>le progrès.</em>">طريق واضح نحو <em>التقدم.</em></h2></div><span class="section-side-note" data-ar="الابتدائي إلى البكالوريا" data-fr="Du primaire au baccalauréat">الابتدائي إلى البكالوريا</span></div>
+        <div class="level-grid" id="offerings-grid">
+          <article class="level-card"><div class="level-top"><span class="level-index">01 / FONDATIONS</span><span class="level-symbol">＋</span></div><div class="level-emoji">✳</div><h3>التعليم الابتدائي</h3><p>تقوية الأساسيات، الحساب الذهني وحل المسائل بطريقة مشوقة وواضحة.</p><div class="level-footer"><span>الرياضيات</span><span class="level-arrow">↗</span></div></article>
+          <article class="level-card featured-level"><div class="level-top"><span class="level-index">02 / PROGRESSION</span><span class="popular-tag" data-ar="الأكثر طلباً" data-fr="Populaire">الأكثر طلباً</span></div><div class="level-emoji">∠</div><h3>التعليم الإعدادي</h3><p>فهم متين للرياضيات والفيزياء، مع تحضير للامتحان الجهوي.</p><div class="level-footer"><span>رياضيات <i>•</i> فيزياء</span><span class="level-arrow">↗</span></div></article>
+          <article class="level-card"><div class="level-top"><span class="level-index">03 / EXCELLENCE</span><span class="level-symbol">↗</span></div><div class="level-emoji">⚛</div><h3>الثانوي التأهيلي</h3><p>مواكبة تخصصية وتمارين وطنية للاستعداد الجيد لامتحانات البكالوريا.</p><div class="level-footer"><span>رياضيات <i>•</i> فيزياء</span><span class="level-arrow">↗</span></div></article>
+        </div>
+      </div>
+    </section>
 
-	<section id="courses" class="courses section bg-light">
-		<h2 class="section-title">المستويات والمواد</h2>
-		<div class="cards-grid">
-			<div class="card">
-				<div class="card-icon">📚</div>
-				<h3>التعليم الابتدائي</h3>
-				<p>تأسيس قوي في الرياضيات، الحساب الذهني، وحل المسائل لتجهيز التلاميذ للمرحلة الإعدادية بثقة.</p>
-			</div>
-			<div class="card">
-				<div class="card-icon">📐</div>
-				<h3>التعليم الثانوي الإعدادي</h3>
-				<p>دروس شاملة في الرياضيات والفيزياء لجميع مستويات الإعدادي، مع تحضير خاص للامتحان الجهوي (الثالثة إعدادي).</p>
-			</div>
-			<div class="card">
-				<div class="card-icon">⚛️</div>
-				<h3>التعليم الثانوي التأهيلي</h3>
-				<p>مرافقة دقيقة في الرياضيات والفيزياء (الجذع المشترك، الأولى والثانية باكالوريا) مع سلاسل تمارين وتصحيح امتحانات وطنية.</p>
-			</div>
-		</div>
-	</section>
+    <section class="offer-section section" id="offers">
+      <div class="container">
+        <div class="offer-head">
+          <div class="offer-intro"><div class="section-kicker"><span class="kicker-number">03</span><span data-ar="الباقات والأسعار الأسبوعية" data-fr="Formules & tarifs hebdomadaires">الباقات والأسعار الأسبوعية</span></div><h2 class="section-heading" data-ar="الاستمرارية تصنع <em>النتيجة.</em>" data-fr="La régularité crée <em>les résultats.</em>">الاستمرارية تصنع <em>النتيجة.</em></h2><p data-ar="كل مستوى دراسي بباقة واضحة وسعر أسبوعي مناسب." data-fr="Chaque niveau scolaire dispose d’une formule claire et d’un tarif hebdomadaire adapté.">كل مستوى دراسي بباقة واضحة وسعر أسبوعي مناسب.</p></div>
+          <a class="underlined-link" href="#contact"><span data-ar="اطلب تفاصيل العرض" data-fr="Demander les détails">اطلب تفاصيل العرض</span><span>↗</span></a>
+        </div>
+        <div class="offers-grid" id="offers-grid">
+          <article class="price-card"><div class="price-card-top"><span class="gold-label" data-ar="باقة أسبوعية" data-fr="Formule hebdomadaire">باقة أسبوعية</span><span class="price-spark">✳</span></div><h3 data-ar="التعليم الابتدائي" data-fr="Primaire">التعليم الابتدائي</h3><p>4 h / semaine</p><div class="price-amount" translate="no"><strong>150</strong><span><span data-ar="د.م." data-fr="DH">د.م.</span> / <small data-ar="أسبوعياً" data-fr="semaine">أسبوعياً</small></span></div><div class="price-divider"></div><ul class="offer-features"><li><span>✓</span><span data-ar="الرياضيات" data-fr="Mathématiques">الرياضيات</span></li><li><span>✓</span><span data-ar="ملخصات وتمارين مع التصحيح" data-fr="Fiches et exercices corrigés">ملخصات وتمارين مع التصحيح</span></li><li><span>✓</span><span data-ar="تتبع مستمر وتواصل مع الأسرة" data-fr="Suivi régulier et échanges avec la famille">تتبع مستمر وتواصل مع الأسرة</span></li></ul><a href="#contact" class="button button-gold price-cta" data-select-level="Primaire"><span data-ar="سجّل في هذه الباقة" data-fr="Choisir cette formule">سجّل في هذه الباقة</span><span>↗</span></a></article>
+          <article class="price-card featured-price-card"><div class="price-card-top"><span class="gold-label" data-ar="الأكثر طلباً" data-fr="Populaire">الأكثر طلباً</span><span class="price-spark">∠</span></div><h3 data-ar="التعليم الإعدادي" data-fr="Collège">التعليم الإعدادي</h3><p>4 h Maths + 4 h Physique / semaine</p><div class="price-amount" translate="no"><strong>200</strong><span><span data-ar="د.م." data-fr="DH">د.م.</span> / <small data-ar="أسبوعياً" data-fr="semaine">أسبوعياً</small></span></div><div class="price-divider"></div><ul class="offer-features"><li><span>✓</span><span data-ar="الرياضيات والفيزياء" data-fr="Mathématiques & Physique">الرياضيات والفيزياء</span></li><li><span>✓</span><span data-ar="ملخصات وتمارين مع التصحيح" data-fr="Fiches et exercices corrigés">ملخصات وتمارين مع التصحيح</span></li><li><span>✓</span><span data-ar="تتبع مستمر وتواصل مع الأسرة" data-fr="Suivi régulier et échanges avec la famille">تتبع مستمر وتواصل مع الأسرة</span></li></ul><a href="#contact" class="button button-gold price-cta" data-select-level="Collège"><span data-ar="سجّل في هذه الباقة" data-fr="Choisir cette formule">سجّل في هذه الباقة</span><span>↗</span></a></article>
+          <article class="price-card"><div class="price-card-top"><span class="gold-label" data-ar="باقة أسبوعية" data-fr="Formule hebdomadaire">باقة أسبوعية</span><span class="price-spark">⚛</span></div><h3 data-ar="الثانوي التأهيلي" data-fr="Lycée">الثانوي التأهيلي</h3><p>4 h Maths + 4 h Physique / semaine</p><div class="price-amount" translate="no"><strong>300</strong><span><span data-ar="د.م." data-fr="DH">د.م.</span> / <small data-ar="أسبوعياً" data-fr="semaine">أسبوعياً</small></span></div><div class="price-divider"></div><ul class="offer-features"><li><span>✓</span><span data-ar="الرياضيات والفيزياء والكيمياء" data-fr="Mathématiques, Physique & Chimie">الرياضيات والفيزياء والكيمياء</span></li><li><span>✓</span><span data-ar="ملخصات وتمارين مع التصحيح" data-fr="Fiches et exercices corrigés">ملخصات وتمارين مع التصحيح</span></li><li><span>✓</span><span data-ar="تتبع مستمر وتواصل مع الأسرة" data-fr="Suivi régulier et échanges avec la famille">تتبع مستمر وتواصل مع الأسرة</span></li></ul><a href="#contact" class="button button-gold price-cta" data-select-level="Lycée"><span data-ar="سجّل في هذه الباقة" data-fr="Choisir cette formule">سجّل في هذه الباقة</span><span>↗</span></a></article>
+        </div>
+        <span class="price-footnote offers-footnote" data-ar="* يتم تأكيد السعر والتوقيت عند التواصل." data-fr="* Tarif et horaires confirmés lors de l’échange.">* يتم تأكيد السعر والتوقيت عند التواصل.</span>
+      </div>
+    </section>
 
-	<section id="program" class="program section">
-		<h2 class="section-title">العرض الأسبوعي المميز</h2>
-		<div class="pricing-card">
-			<h3>البرنامج المتكامل (رياضيات + فيزياء)</h3>
-			<div class="price">1600 <span>درهم</span></div>
-			<ul class="features">
-				<li>✔ 4 ساعات أسبوعياً في مادة الرياضيات</li>
-				<li>✔ 4 ساعات أسبوعياً في مادة الفيزياء</li>
-				<li>✔ ملخصات دروس احترافية (PDF)</li>
-				<li>✔ سلاسل تمارين متدرجة مع التصحيح المفصل</li>
-				<li>✔ تتبع مستمر وتحضير للفروض</li>
-			</ul>
-			<a href="#contact" class="btn primary-btn">احجز مقعدك</a>
-		</div>
-	</section>
+    <section class="resources-section section" id="resources">
+      <div class="container">
+        <div class="section-head"><div><div class="section-kicker"><span class="kicker-number">04</span><span data-ar="المستويات الدراسية" data-fr="Niveaux scolaires">المستويات الدراسية</span></div><h2 class="section-heading" data-ar="قائمة <em>المستويات الدراسية.</em>" data-fr="Liste des <em>niveaux scolaires.</em>">قائمة <em>المستويات الدراسية.</em></h2></div><a class="underlined-link" href="#contact"><span data-ar="اطلب الموارد" data-fr="Demander les ressources">اطلب الموارد</span><span>↗</span></a></div>
+        <div class="resource-filters" id="resource-filters" role="tablist" aria-label="تصفية المستويات الدراسية">
+          <button type="button" class="resource-filter active" data-level-filter="all" data-ar="الكل" data-fr="Tous">الكل</button>
+          <button type="button" class="resource-filter" data-level-filter="Primaire" data-ar="التعليم الابتدائي" data-fr="Primaire">التعليم الابتدائي</button>
+          <button type="button" class="resource-filter" data-level-filter="Collège" data-ar="التعليم الإعدادي" data-fr="Collège">التعليم الإعدادي</button>
+          <button type="button" class="resource-filter" data-level-filter="Lycée" data-ar="الثانوي التأهيلي" data-fr="Lycée">الثانوي التأهيلي</button>
+        </div>
+        <div class="levels-playlist" id="resources-grid"></div>
+      </div>
+    </section>
 
-	<section id="contact" class="contact section bg-light">
-		<h2 class="section-title">التسجيل والتواصل</h2>
-		<div class="contact-container">
-			<form id="registerForm" class="contact-form">
-				<div class="form-group">
-					<label for="name">الاسم الكامل للتلميذ(ة):</label>
-					<input type="text" id="name" placeholder="أدخل الاسم الكامل" required>
-				</div>
-				<div class="form-group">
-					<label for="level">المستوى الدراسي:</label>
-					<select id="level" required>
-						<option value="">-- اختر المستوى --</option>
-						<option value="ابتدائي">التعليم الابتدائي</option>
-						<option value="إعدادي">التعليم الثانوي الإعدادي</option>
-						<option value="تأهيلي">التعليم الثانوي التأهيلي</option>
-					</select>
-				</div>
-				<div class="form-group">
-					<label for="phone">رقم الهاتف:</label>
-					<input type="tel" id="phone" placeholder="06XXXXXXXX" required>
-				</div>
-				<button type="submit" class="btn primary-btn full-width">إرسال طلب التسجيل</button>
-				<p id="formMessage" class="form-message"></p>
-			</form>
-		</div>
-	</section>
+    <section class="schedule-section section" id="schedule">
+      <div class="container schedule-layout"><div><div class="section-kicker"><span class="kicker-number">05</span><span data-ar="تعلم بالوقت الذي يناسبك" data-fr="Des horaires adaptés">تعلم بالوقت الذي يناسبك</span></div><h2 class="section-heading" data-ar="حصص منظمة،<br><em>تقدم مستمر.</em>" data-fr="Des cours réguliers,<br><em>des progrès durables.</em>">حصص منظمة،<br><em>تقدم مستمر.</em></h2><p data-ar="حصص عن بُعد أو حضورية بمكناس • 10 تلاميذ كحد أقصى لكل مجموعة." data-fr="Cours en ligne ou en présentiel à Meknès • 10 élèves maximum par groupe.">حصص عن بُعد أو حضورية بمكناس • 10 تلاميذ كحد أقصى لكل مجموعة.</p></div><div class="schedule-list" id="schedule-list"><div class="schedule-empty">يتم الإعلان عن المواعيد عند التسجيل</div></div></div>
+      <div class="container subject-strip"><div><span class="section-kicker"><span class="kicker-number">06</span><span data-ar="المواد والبرامج" data-fr="Matières & programmes">المواد والبرامج</span></span><h2 data-ar="تعلم بتركيز." data-fr="Apprendre avec méthode.">تعلم بتركيز.</h2></div><div class="subject-list" id="subjects-list"><span>الرياضيات</span><span>الفيزياء</span><span>الكيمياء</span></div></div>
+    </section>
 
-	<!-- زر واتساب عائم (بدّل 212625808110
-      برقمك الدولي) -->
-	<a href="https://wa.me/212625808110" target="_blank" rel="noopener noreferrer" class="whatsapp-float">
-		واتساب
-	</a>
+    <section class="quote-section">
+      <div class="container quote-layout"><span class="quote-mark">“</span><blockquote data-ar="عندما يفهم التلميذ «لماذا»، تصبح كل مسألة فرصة جديدة للنجاح." data-fr="Quand l’élève comprend le « pourquoi », chaque exercice devient une nouvelle occasion de réussir.">عندما يفهم التلميذ «لماذا»، تصبح كل مسألة فرصة جديدة للنجاح.</blockquote><div class="quote-author"><span class="quote-avatar">KR</span><span><strong>الأستاذ خالد رزقي</strong><small>MATHÉMATIQUES · PHYSIQUE</small></span></div></div>
+    </section>
 
-	<footer>
-		<p>© 2026 Prof. Khalid Rezqi - مكناس. جميع الحقوق محفوظة.</p>
-	</footer>
+    <section class="testimonials-section section" id="testimonials">
+      <div class="container"><div class="section-head"><div><div class="section-kicker"><span class="kicker-number">07</span><span data-ar="تقدم نحتفي به" data-fr="Des progrès à célébrer">تقدم نحتفي به</span></div><h2 class="section-heading" data-ar="كلمات من <em>رحلتهم.</em>" data-fr="Leurs mots sur <em>leur parcours.</em>">كلمات من <em>رحلتهم.</em></h2></div><span class="section-side-note" data-ar="آراء وتجارب" data-fr="Avis & témoignages">آراء وتجارب</span></div><div class="testimonial-grid" id="testimonials-grid"><article class="testimonial-card"><span class="testimonial-stars">★★★★★</span><p>« مع الشرح خطوة بخطوة، أصبحت أفهم الدروس وأحل التمارين بثقة أكبر. »</p><div class="testimonial-person"><span class="testimonial-avatar">ط</span><span><strong>تلميذ(ة)</strong><small>الثانوي التأهيلي</small></span></div></article></div></div>
+    </section>
 
-	<script src="script.js"></script>
+    <section class="faq-section section" id="faq">
+      <div class="container faq-layout"><div><div class="section-kicker"><span class="kicker-number">08</span><span data-ar="إجابات واضحة" data-fr="Réponses pratiques">إجابات واضحة</span></div><h2 class="section-heading" data-ar="أسئلة <em>متكررة.</em>" data-fr="Questions <em>fréquentes.</em>">أسئلة <em>متكررة.</em></h2><p data-ar="هل لديك سؤال آخر؟ يسعدني التواصل معك." data-fr="Une autre question ? Contactez-moi.">هل لديك سؤال آخر؟ يسعدني التواصل معك.</p></div><div class="faq-list" id="faq-list"><details><summary>ما هي المستويات التي تستفيد من الدروس؟<span>＋</span></summary><p>الدروس موجهة لتلاميذ الابتدائي والإعدادي والثانوي التأهيلي.</p></details><details><summary>هل الدروس حضورية أم عن بُعد؟<span>＋</span></summary><p>تتوفر إمكانية الدروس الحضورية في مكناس أو عن بُعد حسب التوقيت.</p></details><details><summary>كيف يمكنني معرفة الأوقات والأسعار؟<span>＋</span></summary><p>أرسل طلب التسجيل وسنتواصل معك لتحديد المستوى والتوقيت المناسب.</p></details></div></div>
+    </section>
+
+    <section class="contact-section section" id="contact">
+      <div class="container contact-layout"><div class="contact-copy"><div class="section-kicker"><span class="kicker-number">09</span><span data-ar="خطوتك الأولى تبدأ هنا" data-fr="Votre première étape">خطوتك الأولى تبدأ هنا</span></div><h2 class="section-heading" data-ar="لنتحدث عن <em>أهدافك.</em>" data-fr="Parlons de <em>vos objectifs.</em>">لنتحدث عن <em>أهدافك.</em></h2><p data-ar="أرسل معلوماتك وسأتواصل معك قريباً لمناقشة المستوى والبرنامج الأنسب." data-fr="Laissez vos coordonnées et je vous recontacte pour trouver le niveau et la formule adaptés.">أرسل معلوماتك وسأتواصل معك قريباً لمناقشة المستوى والبرنامج الأنسب.</p><div class="contact-info"><span class="contact-info-icon">⌁</span><span><small data-ar="المدينة" data-fr="Ville">المدينة</small><strong id="contact-city">مكناس، المغرب</strong></span></div>      <div class="contact-info"><span class="contact-info-icon">◷</span><span><small data-ar="الرد على الطلبات" data-fr="Réponse aux demandes">الرد على الطلبات</small><strong data-ar="خلال يوم دراسي" data-fr="Sous un jour ouvré">خلال يوم دراسي</strong></span></div><div class="profile-contact-links" id="profile-contact-links"></div></div>
+        <form class="contact-form" id="registerForm" novalidate>
+          <div class="form-header"><strong data-ar="طلب معلومات / تسجيل" data-fr="Demande d’information / inscription">طلب معلومات / تسجيل</strong><span>01 — 03</span></div>
+          <label class="hp-field" aria-hidden="true">Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+          <label><span data-ar="اسم التلميذ(ة)" data-fr="Nom de l’élève">اسم التلميذ(ة)</span><input type="text" name="student_name" placeholder="الاسم الكامل" data-placeholder-ar="الاسم الكامل" data-placeholder-fr="Nom complet" required minlength="2" maxlength="120" autocomplete="name"></label>
+          <div class="form-row"><label><span data-ar="المستوى الدراسي" data-fr="Niveau scolaire">المستوى الدراسي</span><select name="level" required><option value="" data-ar="اختر المستوى" data-fr="Choisir un niveau">اختر المستوى</option><option value="Primaire" data-ar="التعليم الابتدائي" data-fr="Primaire">التعليم الابتدائي</option><option value="Collège" data-ar="التعليم الإعدادي" data-fr="Collège">التعليم الإعدادي</option><option value="Lycée" data-ar="الثانوي التأهيلي" data-fr="Lycée">الثانوي التأهيلي</option></select></label><label><span data-ar="رقم الهاتف" data-fr="Téléphone">رقم الهاتف</span><input type="tel" name="phone" placeholder="06 00 00 00 00" required minlength="6" maxlength="24" autocomplete="tel"></label></div>
+          <label><span data-ar="رسالتك (اختياري)" data-fr="Votre message (facultatif)">رسالتك (اختياري)</span><textarea name="message" rows="3" maxlength="1000" placeholder="المادة، الهدف، أو أي سؤال..." data-placeholder-ar="المادة، الهدف، أو أي سؤال..." data-placeholder-fr="Matière, objectif ou question…"></textarea></label>
+          <button class="button button-dark form-submit" type="submit"><span data-ar="إرسال الطلب" data-fr="Envoyer ma demande">إرسال الطلب</span><span>↗</span></button>
+          <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+          <small class="privacy-note" data-ar="بإرسال الطلب، أنت توافق على التواصل معك بخصوص الدروس." data-fr="En envoyant ce formulaire, vous acceptez d’être recontacté au sujet des cours.">بإرسال الطلب، أنت توافق على التواصل معك بخصوص الدروس.</small>
+        </form></div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="#home"><span class="brand-mark">K<span>R</span></span><span class="brand-copy"><strong>PRF_KHALID_REZQI</strong><small>MEKNÈS · MAROC</small></span></a><span>© <span id="current-year">2026</span> <span data-ar="جميع الحقوق محفوظة" data-fr="Tous droits réservés">جميع الحقوق محفوظة</span></span><a href="admin.html" class="admin-link">Admin ↗</a></div></footer>
+  <a class="whatsapp-float" id="whatsapp-link" href="https://wa.me/212625808110" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">◉ <span>WhatsApp</span></a>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="curriculum-catalog.js?v=20261229b"></script>
+  <script src="script.js?v=20261229b"></script>
 </body>
 </html>
